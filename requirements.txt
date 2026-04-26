@@ -1,0 +1,5 @@
+# Run inside Docker or with ROS 2 Jazzy sourced:
+#   source /opt/ros/jazzy/setup.bash
+# rclpy, sensor_msgs, std_msgs are provided by the ROS 2 environment, not pip.
+
+mcp>=1.0.0

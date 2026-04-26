@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>so101_agent_bridge</name>
+  <version>0.1.0</version>
+  <description>
+    ROS 2 bridge node that translates JSON commands from the SO-101 MCP server
+    into sensor_msgs/JointState messages for the so101_ros2_bridge hardware driver.
+  </description>
+
+  <maintainer email="mailsinghanshuman@gmail.com">Anshuman Singh</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
